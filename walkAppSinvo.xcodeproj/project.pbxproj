@@ -31,6 +31,7 @@
 		5DDFBCDE2AA5E8C400B026DD /* TabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDFBCDD2AA5E8C400B026DD /* TabBarView.swift */; };
 		5DDFBCE02AA5EA3F00B026DD /* CollectionViewCell1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDFBCDF2AA5EA3F00B026DD /* CollectionViewCell1.swift */; };
 		5DDFBCE22AA602F800B026DD /* collectionViewModel2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDFBCE12AA602F800B026DD /* collectionViewModel2.swift */; };
+		F99BE03C2F520D6900057724 /* dfdkViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99BE03B2F520D6900057724 /* dfdkViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -79,6 +80,7 @@
 		5DDFBCDD2AA5E8C400B026DD /* TabBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarView.swift; sourceTree = "<group>"; };
 		5DDFBCDF2AA5EA3F00B026DD /* CollectionViewCell1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewCell1.swift; sourceTree = "<group>"; };
 		5DDFBCE12AA602F800B026DD /* collectionViewModel2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = collectionViewModel2.swift; sourceTree = "<group>"; };
+		F99BE03B2F520D6900057724 /* dfdkViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = dfdkViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -135,6 +137,7 @@
 				5DDFBCCA2AA5BD9700B026DD /* Model */,
 				5DDFBC8C2AA5AA0000B026DD /* AppDelegate.swift */,
 				5DDFBC8E2AA5AA0000B026DD /* SceneDelegate.swift */,
+				F99BE03B2F520D6900057724 /* dfdkViewController.swift */,
 				5DDFBC902AA5AA0000B026DD /* ViewController.swift */,
 				5DDFBC922AA5AA0000B026DD /* Main.storyboard */,
 				5DDFBC952AA5AA0500B026DD /* Assets.xcassets */,
@@ -349,6 +352,7 @@
 				5DDFBC912AA5AA0000B026DD /* ViewController.swift in Sources */,
 				5DDFBCC72AA5AB7700B026DD /* MyQrViewController.swift in Sources */,
 				5D9018D12ACAB5B00002A9D8 /* navitaionViewController.swift in Sources */,
+				F99BE03C2F520D6900057724 /* dfdkViewController.swift in Sources */,
 				5DDFBCD42AA5C05F00B026DD /* DataService.swift in Sources */,
 				5DDFBCE02AA5EA3F00B026DD /* CollectionViewCell1.swift in Sources */,
 				5DDFBC8D2AA5AA0000B026DD /* AppDelegate.swift in Sources */,
