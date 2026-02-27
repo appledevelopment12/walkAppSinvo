@@ -32,6 +32,7 @@
 		5DDFBCE02AA5EA3F00B026DD /* CollectionViewCell1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDFBCDF2AA5EA3F00B026DD /* CollectionViewCell1.swift */; };
 		5DDFBCE22AA602F800B026DD /* collectionViewModel2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DDFBCE12AA602F800B026DD /* collectionViewModel2.swift */; };
 		F99BE03C2F520D6900057724 /* dfdkViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99BE03B2F520D6900057724 /* dfdkViewController.swift */; };
+		F99BE03E2F520E8900057724 /* tempVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99BE03D2F520E8900057724 /* tempVC.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -81,6 +82,7 @@
 		5DDFBCDF2AA5EA3F00B026DD /* CollectionViewCell1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewCell1.swift; sourceTree = "<group>"; };
 		5DDFBCE12AA602F800B026DD /* collectionViewModel2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = collectionViewModel2.swift; sourceTree = "<group>"; };
 		F99BE03B2F520D6900057724 /* dfdkViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = dfdkViewController.swift; sourceTree = "<group>"; };
+		F99BE03D2F520E8900057724 /* tempVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tempVC.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -138,6 +140,7 @@
 				5DDFBC8C2AA5AA0000B026DD /* AppDelegate.swift */,
 				5DDFBC8E2AA5AA0000B026DD /* SceneDelegate.swift */,
 				F99BE03B2F520D6900057724 /* dfdkViewController.swift */,
+				F99BE03D2F520E8900057724 /* tempVC.swift */,
 				5DDFBC902AA5AA0000B026DD /* ViewController.swift */,
 				5DDFBC922AA5AA0000B026DD /* Main.storyboard */,
 				5DDFBC952AA5AA0500B026DD /* Assets.xcassets */,
@@ -357,6 +360,7 @@
 				5DDFBCE02AA5EA3F00B026DD /* CollectionViewCell1.swift in Sources */,
 				5DDFBC8D2AA5AA0000B026DD /* AppDelegate.swift in Sources */,
 				5DDFBCD92AA5CDC100B026DD /* CollectionViewCell2.swift in Sources */,
+				F99BE03E2F520E8900057724 /* tempVC.swift in Sources */,
 				5DDFBCDC2AA5D79E00B026DD /* cardView.swift in Sources */,
 				5DDFBCC32AA5AB5A00B026DD /* ScanQrViewController.swift in Sources */,
 				5DDFBCC92AA5AB8B00B026DD /* ProfileViewController.swift in Sources */,
