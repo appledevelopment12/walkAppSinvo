@@ -8,7 +8,7 @@
 import UIKit
 
 class CollectionViewCell1: UICollectionViewCell {
-    
+    // rohit 
     
     @IBOutlet weak var img1: UIImageView!
     
